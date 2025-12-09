@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&display=swap"
+            rel="stylesheet"
+        />
+        <title>Карточный каталог</title>
+    </head>
+    <body>
+        <main id="app">
+            <div class="conteiner">
+                <div class="services conteiner__services">
+                    <div class="services__header">
+                        <h6
+                            class="sub-title services__sub-title sub-title--uppercase"
+                        >
+                            Enjoy your studying!
+                        </h6>
+                        <h1 class="title">Our online courses</h1>
+                    </div>
+                    <nav class="services__navigate">
+                        <div class="categories">
+                            <ul class="categories__list">
+                                <li class="categories__item">
+                                    <button
+                                        class="button categories__button"
+                                        data-text="all"
+                                    >
+                                        All
+                                        <sup class="button__count">17</sup>
+                                    </button>
+                                </li>
+                                <li class="categories__item">
+                                    <button
+                                        class="button categories__button"
+                                        data-text="marketing"
+                                    >
+                                        Marketing<span class="button__count"
+                                            >4</span
+                                        >
+                                    </button>
+                                </li>
+                                <li class="categories__item">
+                                    <button
+                                        class="button categories__button"
+                                        data-text="management"
+                                    >
+                                        Management<span class="button__count"
+                                            >3</span
+                                        >
+                                    </button>
+                                </li>
+                                <li class="categories__item">
+                                    <button
+                                        class="button categories__button"
+                                        data-text="hr & recruting"
+                                    >
+                                        HR & Recruting<span
+                                            class="button__count"
+                                            >5</span
+                                        >
+                                    </button>
+                                </li>
+                                <li class="categories__item">
+                                    <button
+                                        class="button categories__button"
+                                        data-text="design"
+                                    >
+                                        Design<span class="button__count"
+                                            >2</span
+                                        >
+                                    </button>
+                                </li>
+                                <li class="categories__item">
+                                    <button
+                                        class="button categories__button"
+                                        data-text="development"
+                                    >
+                                        Development
+                                        <span class="button__count">3</span>
+                                    </button>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="search">
+                            <div class="search__input-wrapper">
+                                <input
+                                    type="text"
+                                    placeholder="Search course..."
+                                    class="input search__input"
+                                />
+
+                                <img
+                                    src="./public/search.svg"
+                                    alt="иконка поиска"
+                                    class="search__icon"
+                                />
+                            </div>
+                        </div>
+                    </nav>
+                    <div class="services__specialists specialists">
+                        <ul class="specialists__list">
+                            <li class="specialists__card card">
+                                <img
+                                    class="card__image"
+                                    src="./public/card/image1.png"
+                                    alt="image1"
+                                />
+                                <div class="card__content">
+                                    <h5 class="lable-card lable-card--bg-green">
+                                        Marketing
+                                    </h5>
+                                    <h4 class="card__title title-card">
+                                        <a
+                                            class="title-card__link"
+                                            href="https://tyumen.hh.ru/chat/4950009053"
+                                            >The Ultimate Google Ads Training
+                                            Course</a
+                                        >
+                                    </h4>
+                                    <div class="card__info">
+                                        <span class="price price--red"
+                                            >$100</span
+                                        >
+                                        <span class="card__divider">|</span>
+                                        <span class="card__name"
+                                            >by Jerome Bell</span
+                                        >
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="specialists__card card">
+                                <img
+                                    class="card__image"
+                                    src="./public/card/image2.png"
+                                    alt="image1"
+                                />
+                                <div class="card__content">
+                                    <span
+                                        class="lable-card lable-card--bg-blue"
+                                    >
+                                        Management
+                                    </span>
+                                    <h4 class="card__title title-card">
+                                        <a
+                                            class="title-card__link"
+                                            href="ссылка на услугу"
+                                            >Product Management Fundamentals</a
+                                        >
+                                    </h4>
+                                    <div class="card__info">
+                                        <span class="price price--red"
+                                            >$480</span
+                                        >
+                                        <span class="card__divider">|</span>
+                                        <span class="card__name"
+                                            >by Marvin McKinney</span
+                                        >
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="specialists__card card">
+                                <img
+                                    class="card__image"
+                                    src="./public/card/image3.png"
+                                    alt="image1"
+                                />
+                                <div class="card__content">
+                                    <h5
+                                        class="card__lable lable-card lable-card--bg-orange"
+                                    >
+                                        HR & Recruting
+                                    </h5>
+                                    <h4 class="card__title title-card">
+                                        <a
+                                            class="title-card__link"
+                                            href="ссылка на услугу"
+                                            >HR Management and Analytics</a
+                                        >
+                                    </h4>
+                                    <div class="card__info">
+                                        <span class="price price--red"
+                                            >$200</span
+                                        >
+                                        <span class="card__divider">|</span>
+                                        <span class="card__name"
+                                            >by Leslie Alexander Li</span
+                                        >
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="specialists__card card">
+                                <img
+                                    class="card__image"
+                                    src="./public/card/image4.png"
+                                    alt="image1"
+                                />
+                                <div class="card__content">
+                                    <h5
+                                        class="card__lable lable-card lable-card--bg-green"
+                                    >
+                                        Marketing
+                                    </h5>
+                                    <h4 class="card__title title-card">
+                                        <a
+                                            class="title-card__link"
+                                            href="ссылка на услугу"
+                                            >Brand Management & PR
+                                            Communications</a
+                                        >
+                                    </h4>
+                                    <div class="card__info">
+                                        <span class="price price--red"
+                                            >$530</span
+                                        >
+                                        <span class="card__divider">|</span>
+                                        <span class="card__name"
+                                            >by Kristin Watson</span
+                                        >
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="specialists__card card">
+                                <img
+                                    class="card__image"
+                                    src="./public/card/image5.png"
+                                    alt="image1"
+                                />
+                                <div class="card__content">
+                                    <h5
+                                        class="card__lable lable-card lable-card--bg-pink"
+                                    >
+                                        Design
+                                    </h5>
+                                    <h4 class="card__title title-card">
+                                        <a
+                                            class="title-card__link"
+                                            href="ссылка на услугу"
+                                            >Graphic Design Basic</a
+                                        >
+                                    </h4>
+                                    <div class="card__info">
+                                        <span class="price price--red"
+                                            >$500</span
+                                        >
+                                        <span class="card__divider">|</span>
+                                        <span class="card__name"
+                                            >by Guy Hawkins</span
+                                        >
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="specialists__card card">
+                                <img
+                                    class="card__image"
+                                    src="./public/card/image6.png"
+                                    alt="image1"
+                                />
+                                <div class="card__content">
+                                    <h5
+                                        class="card__lable lable-card lable-card--bg-blue"
+                                    >
+                                        Management
+                                    </h5>
+                                    <h4 class="card__title title-card">
+                                        <a
+                                            class="title-card__link"
+                                            href="ссылка на услугу"
+                                            >Business Development Management</a
+                                        >
+                                    </h4>
+                                    <div class="card__info">
+                                        <span class="price price--red"
+                                            >$400</span
+                                        >
+                                        <span class="card__divider">|</span>
+                                        <span class="card__name"
+                                            >by Dianne Russell</span
+                                        >
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="specialists__card card">
+                                <img
+                                    class="card__image"
+                                    src="./public/card/image7.png"
+                                    alt="image1"
+                                />
+                                <div class="card__content">
+                                    <h5
+                                        class="card__lable lable-card lable-card--bg-violet"
+                                    >
+                                        Development
+                                    </h5>
+                                    <h4 class="card__title title-card">
+                                        <a
+                                            class="title-card__link"
+                                            href="ссылка на услугу"
+                                            >Highload Software Architecture</a
+                                        >
+                                    </h4>
+                                    <div class="card__info">
+                                        <span class="price price--red"
+                                            >$600</span
+                                        >
+                                        <span class="card__divider">|</span>
+                                        <span class="card__name"
+                                            >by Brooklyn Simmons</span
+                                        >
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="specialists__card card">
+                                <img
+                                    class="card__image"
+                                    src="./public/card/image8.png"
+                                    alt="image1"
+                                />
+                                <div class="card__content">
+                                    <h5
+                                        class="card__lable lable-card lable-card--bg-orange"
+                                    >
+                                        HR & Recruting
+                                    </h5>
+                                    <h4 class="card__title title-card">
+                                        <a
+                                            class="title-card__link"
+                                            href="ссылка на услугу"
+                                            >Human Resources – Selection and
+                                            Recruitment</a
+                                        >
+                                    </h4>
+                                    <div class="card__info">
+                                        <span class="price price--red"
+                                            >$150</span
+                                        >
+                                        <span class="card__divider">|</span>
+                                        <span class="card__name"
+                                            >by Kathryn Murphy</span
+                                        >
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="specialists__card card">
+                                <img
+                                    class="card__image"
+                                    src="./public/card/image9.png"
+                                    alt="image1"
+                                />
+                                <div class="card__content">
+                                    <h5
+                                        class="card__lable lable-card lable-card--bg-pink"
+                                    >
+                                        Design
+                                    </h5>
+                                    <h4 class="card__title title-card">
+                                        <a
+                                            class="title-card__link"
+                                            href="ссылка на услугу"
+                                            >User Experience. Human-centered
+                                            Design</a
+                                        >
+                                    </h4>
+                                    <div class="card__info">
+                                        <span
+                                            class="card__price price price--red"
+                                            >$240</span
+                                        >
+                                        <span class="card__divider">|</span>
+                                        <span class="name">by Cody Fisher</span>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="specialists__card card">
+                                <img
+                                    class="card__image"
+                                    src="./public/card/image9.png"
+                                    alt="image1"
+                                />
+                                <div class="card__content">
+                                    <h5
+                                        class="card__lable lable-card lable-card--bg-pink"
+                                    >
+                                        Design
+                                    </h5>
+                                    <h4 class="card__title title-card">
+                                        <a
+                                            class="title-card__link"
+                                            href="ссылка на услугу"
+                                            >User Experience. Human-centered
+                                            Design</a
+                                        >
+                                    </h4>
+                                    <div class="card__info">
+                                        <span
+                                            class="card__price price price--red"
+                                            >$240</span
+                                        >
+                                        <span class="card__divider">|</span>
+                                        <span class="name">by Cody Fisher</span>
+                                    </div>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="services__load-more load-more">
+                        <img
+                            class="load-more__icon"
+                            src="./public/load-more.svg"
+                            alt="иконка load-more"
+                        />
+                        <button class="load-more__button button">
+                            Load more
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </main>
+        <script type="module" src="/src/main.js"></script>
+    </body>
+</html>

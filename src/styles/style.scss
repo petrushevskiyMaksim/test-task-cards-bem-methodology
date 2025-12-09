@@ -1,0 +1,33 @@
+@import './reset.scss';
+@import './variables.scss';
+@import './conteiner/container.scss';
+@import './services/services.scss';
+@import './title/title.scss';
+@import './sub-title/sub-title.scss';
+@import './button/button.scss';
+@import './categories/categories.scss';
+@import './search/search.scss';
+@import './input/input.scss';
+@import './card/card.scss';
+@import './lable-card/lable-card.scss';
+@import './title-card/title-card.scss';
+@import './price/price.scss';
+@import './specialists/specialists.scss';
+@import './load-more/load-more.scss';
+
+:root {
+    font-family: 'Lato', Avenir, Helvetica, Arial, sans-serif;
+    font-size: $font-size-m;
+    line-height: $line-height-m;
+    font-weight: $font-weight-regular;
+    color: $color-primary;
+}
+
+body {
+    background-color: $color-secondary;
+}
+
+#app {
+    max-width: 1920px;
+    margin: 0 auto;
+}

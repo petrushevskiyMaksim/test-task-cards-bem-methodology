@@ -1,0 +1,31 @@
+.lable-card {
+    max-width: fit-content;
+    padding: 1px 8px;
+    font-size: $font-size-s;
+    border-radius: $border-radius;
+    -webkit-border-radius: $border-radius;
+    -moz-border-radius: $border-radius;
+    -ms-border-radius: $border-radius;
+    -o-border-radius: $border-radius;
+    color: $color-secondary;
+
+    &--bg-green {
+        background-color: #03cea4;
+    }
+
+    &--bg-blue {
+        background-color: #5a87fc;
+    }
+
+    &--bg-orange {
+        background-color: #f89828;
+    }
+
+    &--bg-pink {
+        background-color: #f52f6e;
+    }
+
+    &--bg-violet {
+        background-color: #7772f1;
+    }
+}

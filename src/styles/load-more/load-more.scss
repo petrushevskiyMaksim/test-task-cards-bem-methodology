@@ -1,0 +1,10 @@
+.load-more {
+    display: flex;
+    cursor: pointer;
+
+    &__icon {
+        width: 22px;
+        height: 20px;
+        object-fit: cover;
+    }
+}

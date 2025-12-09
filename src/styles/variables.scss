@@ -1,0 +1,31 @@
+// Размеры шрифтов
+$font-size-s: 14px;
+$font-size-m: 16px;
+$font-size-l: 18px;
+$font-size-xl: 20px;
+$font-size-xxl: 46px;
+
+// Вес шрифтов
+$font-weight-regular: 400;
+$font-weight-bold: 700;
+$font-weight-black: 900;
+
+// Отступы шрифтов
+$line-height-s: 1.3;
+$line-height-m: 1.5;
+$line-height-l: 1.6;
+
+// Цвет шрифтов
+$color-primary: #1e212c;
+$color-secondary: #fff;
+$color-red: #ff4242;
+$color-grey-semi-bold: #9a9ca5;
+$color-grey-bold: #787a80;
+$color-grey-extra-bold: #424551;
+
+// Бордер
+$border-radius: 4px;
+
+// Отступы для кнопки
+$padding-button-x: clamp(5px, 1vw, 10px);
+$padding-button-y: clamp(10px, 2vw, 20px);

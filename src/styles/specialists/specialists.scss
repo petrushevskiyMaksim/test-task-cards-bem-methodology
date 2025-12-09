@@ -1,0 +1,7 @@
+.specialists {
+    &__list {
+        display: flex;
+        flex-wrap: wrap;
+        gap: clamp(10px, 2vw, 30px);
+    }
+}

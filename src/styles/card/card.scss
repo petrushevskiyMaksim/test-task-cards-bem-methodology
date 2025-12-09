@@ -1,0 +1,52 @@
+.card {
+    display: flex;
+    flex-direction: column;
+    max-width: 390px;
+    flex: 1 1 300px;
+    background-color: $color-secondary;
+    border: 1px solid #e5e8ed;
+    border-radius: $border-radius;
+    transition: transform 0.3s ease-in, opacity 0.3s ease-in;
+    cursor: pointer;
+    box-shadow: 0px 4px 4px -4px #1e212c08, 0px 12px 10px -6px #9a9ca50a,
+        0px 30px 24px -10px #9a9ca50d, 0px 80px 80px -20px #9a9ca514;
+    -webkit-border-radius: $border-radius;
+    -moz-border-radius: $border-radius;
+    -ms-border-radius: $border-radius;
+    -o-border-radius: $border-radius;
+    -webkit-transition: transform 0.3s ease-in, opacity 0.3s ease-in;
+    -moz-transition: transform 0.3s ease-in, opacity 0.3s ease-in;
+    -ms-transition: transform 0.3s ease-in, opacity 0.3s ease-in;
+    -o-transition: transform 0.3s ease-in, opacity 0.3s ease-in;
+    &__image {
+        display: block;
+        height: 240px;
+        object-fit: cover;
+        border-top-left-radius: $border-radius;
+        border-top-right-radius: $border-radius;
+    }
+
+    &__content {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        padding: 24px;
+    }
+
+    &__info {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        font-size: $font-size-l;
+        color: $color-grey-bold;
+    }
+
+    &:hover {
+        transform: scale(1.01);
+        -webkit-transform: scale(1.01);
+        -moz-transform: scale(1.01);
+        -ms-transform: scale(1.01);
+        -o-transform: scale(1.01);
+        opacity: 0.8;
+    }
+}

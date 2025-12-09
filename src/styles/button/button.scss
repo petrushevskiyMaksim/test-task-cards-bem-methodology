@@ -1,0 +1,15 @@
+.button {
+    position: relative;
+    font-size: $font-size-m;
+    font-weight: $font-weight-bold;
+    line-height: $line-height-l;
+
+    &__count {
+        padding-left: 2px;
+        vertical-align: super;
+        font-size: 10px;
+        font-weight: $font-weight-black;
+    }
+
+    
+}

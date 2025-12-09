@@ -1,0 +1,32 @@
+.categories {
+    &__list {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: clamp(5px, 1vw, 12px);
+    }
+
+    &__button {
+        padding: $padding-button-x $padding-button-y;
+        color: $color-grey-semi-bold;
+        transition: opacity 0.2s ease-in;
+        -webkit-transition: opacity 0.2s ease-in;
+        -moz-transition: opacity 0.2s ease-in;
+        -ms-transition: opacity 0.2s ease-in;
+        -o-transition: opacity 0.2s ease-in;
+        
+        &:hover {
+            opacity: 0.5;
+        }
+
+        &--active {
+            color: $color-red;
+            border: 1px solid $color-red;
+            border-radius: 4px;
+            -webkit-border-radius: 4px;
+            -moz-border-radius: 4px;
+            -ms-border-radius: 4px;
+            -o-border-radius: 4px;
+        }
+    }
+}
